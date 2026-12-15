@@ -1,3 +1,6 @@
+#ifndef COMMON_H
+#define COMMON_H
+
 #ifndef __cplusplus
 // If we don't have access to C99, stdbool.h is not available and we need to supply 'bool' and 'inline'
 #if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 199901L
@@ -16,7 +19,7 @@ typedef unsigned char bool;
 
 typedef int bool32;
 typedef unsigned char u8;
-typedef char s8;
+typedef signed char s8;
 typedef unsigned short u16;
 typedef short s16;
 typedef unsigned int u32;
@@ -58,6 +61,8 @@ typedef long long s64;
 #define PATH_SEP "/"
 #endif
 
+#include <stdlib.h> // for abort()
+
 static inline void fatal_error(void) {
 	abort();
 }
@@ -72,3 +77,5 @@ static inline void fatal_error(void) {
 
 #define ASSERT(expr) do { if(!((expr))) fatal_error(); } while (0)
 #define BREAKPOINT do { int _ = 5; } while (0)
+
+#endif //COMMON_H
