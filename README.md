@@ -1,5 +1,5 @@
-This fork of Reverse contains different forks:
-- original_fork: an up-to-date fork of the original repository
+This fork of Reverse contains different branches:
+- main: an up-to-date fork of the original repository
 - new_features: adding new features and improvements to the game
 - ports: ports to other platforms, will be splitted later
 - test: testing commits and merge functionality of git
